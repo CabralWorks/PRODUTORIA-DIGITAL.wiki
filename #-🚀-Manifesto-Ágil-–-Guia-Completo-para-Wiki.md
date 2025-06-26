@@ -1,5 +1,3 @@
-# 🚀 Manifesto Ágil – Guia Completo para Wiki
-
 ## 📖 O que é o Manifesto Ágil?
 
 O **Manifesto Ágil** foi criado em 2001 por 17 especialistas em desenvolvimento de software.  
