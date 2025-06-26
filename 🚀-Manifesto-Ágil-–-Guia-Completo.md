@@ -62,13 +62,6 @@ Embora tenha surgido para o desenvolvimento de software, o Manifesto Ágil hoje 
 
 ---
 
-## 📚 Recursos Oficiais
-
-- 🌐 [Manifesto Ágil Original (agilemanifesto.org)](https://agilemanifesto.org/iso/ptbr/)
-- 📘 [Explicações dos 12 Princípios](https://agilemanifesto.org/principles.html)
-
----
-
 ## 🖋️ Créditos
 
-> Conteúdo criado por **@produtoriadigital** como apoio ao estudo para o exame **PSM I** e projetos ágeis com Scrum.
+> Conteúdo criado por **@produtoriadigital** como apoio erevisão ao estudo para o exame **PSM I** e projetos ágeis com Scrum.
