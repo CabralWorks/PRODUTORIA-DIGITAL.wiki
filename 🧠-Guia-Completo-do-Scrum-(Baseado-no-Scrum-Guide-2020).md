@@ -115,13 +115,6 @@ Todos os eventos são **timeboxed** e ocorrem dentro da **Sprint**.
 
 ---
 
-## 📚 Recursos Úteis
-
-- 📘 [Scrum Guide 2020 (Português)](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Portuguese-Brazil.pdf)
-- 🌐 [Scrum.org – PSM I](https://www.scrum.org/professional-scrum-master-i-certification)
-
----
-
 ## 🖋️ Créditos
 
-> Conteúdo criado por **@produtoriadigital** como apoio ao estudo para o exame **PSM I** e projetos ágeis com Scrum.
+> Conteúdo criado por **@produtoriadigital** como apoio erevisão ao estudo para o exame **PSM I** e projetos ágeis com Scrum.
