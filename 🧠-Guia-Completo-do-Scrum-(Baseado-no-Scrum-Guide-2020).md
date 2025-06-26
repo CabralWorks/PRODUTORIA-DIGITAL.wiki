@@ -33,7 +33,7 @@ O **Scrum Team** é composto por:
 
 ### 1. Product Owner (PO)
 - Responsável por **maximizar o valor** do produto.
-- Gerencia o **Product Backlog**.
+- Gerenciamento do **Product Backlog**.
 - Representa os **stakeholders** e clientes.
 
 ### 2. Scrum Master (SM)
