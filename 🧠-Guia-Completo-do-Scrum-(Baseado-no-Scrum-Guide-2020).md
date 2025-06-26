@@ -1,5 +1,3 @@
-# 🧠 Guia Completo do Scrum (Baseado no Scrum Guide 2020)
-
 ## 📌 O que é Scrum?
 
 **Scrum** é um **framework leve** que ajuda pessoas, times e organizações a gerar valor por meio de **soluções adaptativas para problemas complexos**.  
@@ -126,4 +124,4 @@ Todos os eventos são **timeboxed** e ocorrem dentro da **Sprint**.
 
 ## 🖋️ Créditos
 
-> Página Wiki criada por **@produtoriadigital** como apoio e revisão ao estudo para o exame **PSM I** e projetos ágeis com Scrum.
+> Conteúdo criado por **@produtoriadigital** como apoio ao estudo para o exame **PSM I** e projetos ágeis com Scrum.
