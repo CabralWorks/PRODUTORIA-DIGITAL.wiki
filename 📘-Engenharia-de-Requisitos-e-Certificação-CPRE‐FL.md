@@ -1,5 +1,3 @@
-# Engenharia de Requisitos & Certificação CPRE-FL (IREB)
-
 ## 📌 O que é Engenharia de Requisitos?
 
 A Engenharia de Requisitos é o processo de identificar, documentar, validar e gerenciar as necessidades e restrições das partes interessadas em relação a um sistema ou projeto. Ela é essencial para garantir que o produto final atenda às expectativas do cliente e dos usuários.
