@@ -84,7 +84,6 @@ Itens detalhados para implementação:
 
 ## 🔗 Recursos Úteis
 
-- [Especificação por Exemplos – Gojko Adzic](https://specificationbyexample.com/)
 - [Scrum Guide (2020)](https://scrumguides.org)
 - [Cucumber Gherkin Reference](https://cucumber.io/docs/gherkin/)
 
