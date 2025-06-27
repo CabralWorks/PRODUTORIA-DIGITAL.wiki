@@ -21,3 +21,8 @@ Caminho crítico: sequência de atividades que determina a duração mínima do 
 Recursos: pessoas, equipamentos ou materiais atribuídos às tarefas.
 
 EAP (Estrutura Analítica do Projeto): decomposição hierárquica do escopo do projeto.
+
+
+### 🖋️ Créditos
+
+> Conteúdo criado por **@produtoriadigital**
