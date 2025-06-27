@@ -120,3 +120,7 @@ A versão mais atual do currículo da CPRE-FL (v3.0) está estruturada em 9 mód
 - [Site Oficial IREB](https://www.ireb.org/)
 - [Syllabus CPRE-FL v3.0 PDF (IREB)](https://www.ireb.org/en/downloads/)
 - [IREB Exam Sample Questions](https://www.ireb.org/en/cpre-foundation-level/sample-questions/)
+
+### 🖋️ Créditos
+
+> Conteúdo criado por **@produtoriadigital**
