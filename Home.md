@@ -10,5 +10,5 @@ Este Wiki reúne conhecimento necessário para quem deseja entender, colaborar o
 - [✍️ Escrita de Requisitos: Linguagem Natural, BDD e Formatos Ágeis](https://github.com/CabralWorks/PRODUTORIA-DIGITAL/wiki/Escrita-de-Requisitos-Linguagem-Natural,-BDD-e-Formatos-%C3%81geis)
 - [📊 MS Project: Guia Rápido e Visual](https://github.com/CabralWorks/PRODUTORIA-DIGITAL/wiki/MS-Project)
 - [📜 Manifesto Ágil - Guia Completo](https://github.com/CabralWorks/PRODUTORIA-DIGITAL/wiki/Manifesto-%C3%81gil-%E2%80%93-Guia-Completo)
-- [🌀 SCRUM (Baseado no Scrum Guide 2020)]([📙-SCRUM-(Baseado-no-Scrum-Guide-2020)](https://github.com/CabralWorks/PRODUTORIA-DIGITAL/wiki/SCRUM-(Baseado-no-Scrum-Guide-2020)))
+- [🌀 SCRUM (Baseado no Scrum Guide 2020)](https://github.com/CabralWorks/PRODUTORIA-DIGITAL/wiki/SCRUM-(Baseado-no-Scrum-Guide-2020))
 
