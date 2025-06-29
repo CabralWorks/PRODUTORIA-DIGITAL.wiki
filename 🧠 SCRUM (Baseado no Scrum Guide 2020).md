@@ -80,11 +80,11 @@ Todos os eventos são **timeboxed** e ocorrem dentro da **Sprint**.
 
 ## 📦 Artefatos do Scrum e Seus Compromissos
 
-| Artefato           | Compromisso associado       | Descrição curta |
-|--------------------|-----------------------------|------------------|
-| **Product Backlog** | **Meta do Produto**         | Lista ordenada com tudo o que é necessário no produto. |
-| **Sprint Backlog**  | **Meta da Sprint**          | Itens selecionados + plano para entrega da Sprint. |
-| **Incremento**      | **Definição de Pronto (DoD)** | Resultado potencialmente utilizável. |
+| Artefato            | Compromisso associado         | Descrição curta                                        |
+| ------------------- | ----------------------------- | ------------------------------------------------------ |
+| **Product Backlog** | **Meta do Produto**           | Lista ordenada com tudo o que é necessário no produto. |
+| **Sprint Backlog**  | **Meta da Sprint**            | Itens selecionados + plano para entrega da Sprint.     |
+| **Incremento**      | **Definição de Pronto (DoD)** | Resultado potencialmente utilizável.                   |
 
 ---
 
@@ -97,12 +97,12 @@ Todos os eventos são **timeboxed** e ocorrem dentro da **Sprint**.
 ## 🧾 Resumo Visual das Timeboxes
 
 | Evento               | Timebox (Sprint de 1 mês) |
-|----------------------|--------------------------|
-| Sprint               | Até 1 mês                |
-| Sprint Planning      | Até 8 horas              |
-| Daily Scrum          | 15 minutos               |
-| Sprint Review        | Até 4 horas              |
-| Sprint Retrospective | Até 3 horas              |
+| -------------------- | ------------------------- |
+| Sprint               | Até 1 mês                 |
+| Sprint Planning      | Até 8 horas               |
+| Daily Scrum          | 15 minutos                |
+| Sprint Review        | Até 4 horas               |
+| Sprint Retrospective | Até 3 horas               |
 
 ---
 

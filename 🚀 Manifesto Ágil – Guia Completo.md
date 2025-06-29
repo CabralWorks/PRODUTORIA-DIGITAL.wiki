@@ -52,13 +52,13 @@ Embora tenha surgido para o desenvolvimento de software, o Manifesto Ágil hoje 
 
 ## 🧠 Cultura Ágil x Processos Tradicionais
 
-| Cultura Ágil                     | Processos Tradicionais             |
-|----------------------------------|------------------------------------|
-| Adaptação constante              | Planejamento rígido                |
-| Colaboração com o cliente        | Documentação extensiva             |
-| Times auto-organizados           | Liderança hierárquica              |
-| Entrega incremental              | Entrega em fases                   |
-| Comunicação direta e constante   | Comunicação formal/documentada     |
+| Cultura Ágil                   | Processos Tradicionais         |
+| ------------------------------ | ------------------------------ |
+| Adaptação constante            | Planejamento rígido            |
+| Colaboração com o cliente      | Documentação extensiva         |
+| Times auto-organizados         | Liderança hierárquica          |
+| Entrega incremental            | Entrega em fases               |
+| Comunicação direta e constante | Comunicação formal/documentada |
 
 ---
 
