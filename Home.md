@@ -1,6 +1,7 @@
-# 📘 Bem-vindo à Produtoria Digital
+# 📘 Bem-vindo à Produtoria Digital!
 
-Este Wiki reúne todo o conhecimento necessário para quem deseja entender, colaborar ou evoluir com o projeto **Produtoria Digital**.
+Este Wiki reúne conhecimento necessário para quem deseja entender, colaborar ou evoluir com o projeto **Produtoria Digital**.
+
 
 ## 📚 Navegação Rápida
 
@@ -11,4 +12,3 @@ Este Wiki reúne todo o conhecimento necessário para quem deseja entender, cola
 - [📜 Manifesto Ágil - Guia Completo](📘-Manifesto-Ágil-–-Guia-Completo)
 - [🌀 SCRUM (Baseado no Scrum Guide 2020)](📙-SCRUM-(Baseado-no-Scrum-Guide-2020))
 
-Welcome to the PRODUTORIA-DIGITAL wiki!

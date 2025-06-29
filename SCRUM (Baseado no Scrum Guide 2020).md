@@ -118,13 +118,7 @@ Todos os eventos são **timeboxed** e ocorrem dentro da **Sprint**.
 ## 🖋️ Créditos
 
 > Conteúdo criado por **@produtoriadigital** como apoio erevisão ao estudo para o exame **PSM I** e projetos ágeis com Scrum.
----------
-# 📙 SCRUM (Baseado no Scrum Guide 2020)
 
-Tudo que você precisa saber sobre:
-
-- Papéis: PO, SM e Devs
-- Eventos: Sprint, Daily, Review, Retrospective
-- Artefatos: Product Backlog, Sprint Backlog, Incremento
+---
 
 👉 Voltar para [Home](Home)

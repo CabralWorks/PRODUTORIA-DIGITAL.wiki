@@ -122,13 +122,7 @@ A versão mais atual do currículo da CPRE-FL (v3.0) está estruturada em 9 mód
 ### 🖋️ Créditos
 
 > Conteúdo criado por **@produtoriadigital**
-------
-# 📙 Engenharia de Requisitos e Certificação CPRE–FL
 
-## O que é Engenharia de Requisitos?
-...
-
-## Sobre a Certificação CPRE–FL
-...
+---
 
 👉 Voltar para [Home](Home)

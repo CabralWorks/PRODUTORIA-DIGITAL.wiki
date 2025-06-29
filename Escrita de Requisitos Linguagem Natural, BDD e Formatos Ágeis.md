@@ -1,4 +1,10 @@
-#### Como documentar requisitos de forma eficiente utilizando linguagem natural estruturada, critérios de aceitação no formato BDD e os modelos de escrita mais usados em ambientes ágeis como Scrum e Kanban.
+## 📗 Escrita de Requisitos: Linguagem Natural, BDD e Formatos Ágeis
+
+Explore os principais formatos utilizados para expressar requisitos de forma clara, objetiva e alinhada com metodologias ágeis.
+
+- Linguagem natural estruturada
+- BDD com Gherkin
+- Critérios de aceite
 
 ---
 
@@ -92,14 +98,7 @@ Itens detalhados para implementação:
 ### 🖋️ Créditos
 
 > Conteúdo criado por **@produtoriadigital**
-----------
-# 📗 Escrita de Requisitos: Linguagem Natural, BDD e Formatos Ágeis
 
-Explore os principais formatos utilizados para expressar requisitos de forma clara, objetiva e alinhada com metodologias ágeis.
-
-- Linguagem natural estruturada
-- BDD com Gherkin
-- Critérios de aceite
-...
+---
 
 👉 Voltar para [Home](Home)

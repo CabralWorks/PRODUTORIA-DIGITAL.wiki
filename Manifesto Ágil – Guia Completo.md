@@ -65,9 +65,7 @@ Embora tenha surgido para o desenvolvimento de software, o Manifesto Ágil hoje 
 ## 🖋️ Créditos
 
 > Conteúdo criado por **@produtoriadigital** como apoio erevisão ao estudo para o exame **PSM I** e projetos ágeis com Scrum.
-----------
-# 📘 Manifesto Ágil – Guia Completo
 
-Os 4 valores e os 12 princípios do Manifesto Ágil explicados de forma simples e aplicável ao dia a dia dos projetos.
+---
 
 👉 Voltar para [Home](Home)
